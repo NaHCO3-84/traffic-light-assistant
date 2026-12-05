@@ -1,2 +1,36 @@
-# traffic-light-assistant
-Android app that detects traffic light state and helps pedestrians decide when to cross.
+# 项目名：行人过街红绿灯辅助 App
+
+简介：用手机摄像头识别红绿灯状态，结合 GPS 定位判断当前是否适合过马路。
+
+## 团队成员
+
+| 角色 | 姓名 | GitHub |
+|---|---|---|
+| 负责人/架构集成 | 刘广仁 | @NaHCO3-84 |
+| 视觉/YOLO |  | @ |
+| GPS/定位 |  | @ |
+| 测试/数据 |  | @ |
+| 产品/展示/文档 |  | @ |
+
+## 技术路线（第一版）
+
+- App：Android 原生（Kotlin）
+- 目标检测：YOLOv8n → TFLite INT8（备选 NCNN）
+- 部署：TFLite Interpreter / YoloMobile
+- 倒计时：暂定视觉读秒
+- GPS：Android 原生定位 API + 距离计算
+
+## 目录结构
+
+- `app/` — Android 应用代码（W4 后放入）
+- `models/` — 模型文件与导出脚本（W4 后放入）
+- `docs/` — 接口定义、需求文档
+- `notes/` — 每人学习笔记与跑通记录
+
+## 当前阶段
+
+W1：全员跑通环境与示例项目
+
+## 安全声明
+
+本项目为学习原型，不替代行人对信号灯的人工判断
